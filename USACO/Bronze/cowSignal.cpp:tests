@@ -1,0 +1,14 @@
+[
+	{
+		"test": "5 4 2\nXXX.\nX..X\nXXX.\nX..X\nXXX."
+	},
+	{
+		"test": "5 4 2\nXXX.\nX..X\nXXX.\nX..X\nXXX."
+	},
+	{
+		"test": "5 4 2\nXXX.\nX..X\nXXX.\nX..X"
+	},
+	{
+		"test": "5 4 2\nXXX.\nX..X\nXXX.\nX..X\nXXX.\n"
+	}
+]
